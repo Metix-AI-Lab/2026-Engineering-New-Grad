@@ -4,11 +4,13 @@
 
 [All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [Browse this career stage](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/new-grad/README.md) · [Selection rules](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/METHODOLOGY.md)
 
-**0 picks** · Employer publication dates **2026-12-26 to 2026-12-28 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-27 to 2026-12-29 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
-No qualifying picks for these dates. Check back after the next daily refresh.
+| Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
+| --- | --- | --- | --- | --- |
+| 2026-12-28 | [LangChain](<https://jobs.ashbyhq.com/langchain>) | [Deployed Engineer (Early Career- SF)](<https://jobs.ashbyhq.com/langchain/0f35c8e1-9318-411d-929b-04c60e6d8522>) | San Francisco, CA | USD 160,000 to 185,000/year · Explicit graduate or early-career opening |
 
 [Download these picks as CSV](jobs.csv)
 
