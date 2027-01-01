@@ -4,14 +4,13 @@
 
 [All job lists](https://github.com/Metix-AI-Lab/daily-job-lists) · [Browse this career stage](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/new-grad/README.md) · [Selection rules](https://github.com/Metix-AI-Lab/daily-job-lists/blob/main/METHODOLOGY.md)
 
-**2 picks** · Employer publication dates **2026-12-29 to 2026-12-31 UTC** · Refreshed daily · Up to 3, one per employer.
+**1 pick** · Employer publication dates **2026-12-30 to 2027-01-01 UTC** · Refreshed daily · Up to 3, one per employer.
 
 US and Canada. Open the job title to apply directly with the employer.
 
 | Date posted (UTC) | Company | Job title / Apply | Location | Why selected |
 | --- | --- | --- | --- | --- |
 | 2026-12-30 | [SGS](<https://careers.smartrecruiters.com/SGS>) | [Laboratory Technician, Jr](<https://jobs.smartrecruiters.com/SGS/744000169415199>) | Fruitland, NM, United States | USD 19 to 21/hour |
-| 2026-12-29 | [Relativity Space](<https://job-boards.greenhouse.io/relativity>) | [Avionics Test Engineer I](<https://boards.greenhouse.io/relativity/jobs/8999086002?gh_jid=8999086002>) | Long Beach, California, United States | Pay disclosed |
 
 [Download these picks as CSV](jobs.csv)
 
